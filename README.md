@@ -2,7 +2,7 @@
 
 ![Adverse Media Review Desk](docs/social-preview.jpg)
 
-**[▶ Open the live demo](https://brandoncandela.github.io/adverse-media-review-desk/)** · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
+**[▶ Open the live demo](https://brandoncandela.github.io/adverse-media-review-desk/)** · [Technical case study](https://brandoncandela.github.io/case-studies/adverse-media-review-desk.html) · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
 
 > **What this shows:** how to decide whether a news story is really about your customer, and how SQL can make that triage logic clear enough to check.
 
