@@ -1,5 +1,7 @@
 # Adverse Media Review Desk
 
+[![CI](https://github.com/brandoncandela/adverse-media-review-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/brandoncandela/adverse-media-review-desk/actions/workflows/ci.yml)
+
 ![Adverse Media Review Desk](docs/social-preview.jpg)
 
 **[▶ Open the live demo](https://brandoncandela.github.io/adverse-media-review-desk/)** · [Technical case study](https://brandoncandela.github.io/case-studies/adverse-media-review-desk.html) · [Portfolio](https://brandoncandela.github.io/) · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · Built by Brandon Candela, CAMS, PMP
